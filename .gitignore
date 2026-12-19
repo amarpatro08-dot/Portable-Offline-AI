@@ -1,0 +1,18 @@
+# Large GGUF model weights (never commit to GitHub)
+models/*.gguf
+*.gguf
+
+# Prebuilt OS binaries
+bin/
+
+# User PDFs and local vector databases
+docs/*.pdf
+docs/*.db
+docs/*.db-wal
+docs/*.db-shm
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
